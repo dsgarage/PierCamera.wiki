@@ -7,6 +7,7 @@ AR Foundation を用いたモバイルAR撮影アプリケーションの技術�
 ### 概要
 - [実装済み要件と技術仕様](./Implemented-Requirements) - プロジェクト全体の技術仕様
 - [AR/Avatar Module Index](./AR-Avatar-Module-Index) - ARアバターモジュールのスクリプトリファレンス
+- [App UI Spec (MVP)](./App-UI-Spec) - アプリUI仕様（MVP版）
 
 ### 詳細仕様
 - [Occlusion Management](./Occlusion-Management) - AR オクルージョン管理の詳細
